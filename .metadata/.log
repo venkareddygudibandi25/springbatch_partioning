@@ -1,0 +1,402 @@
+!SESSION 2026-06-02 15:02:16.851 -----------------------------------------------
+eclipse.buildId=4.37.0.202509051843
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2026-06-02 15:02:20.569
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2026-06-02 15:02:20.817
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (331) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2026-06-02 15:03:33.475
+!MESSAGE Logback config file: D:\GVR\springbatch_partioning\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-06-02 15:03:33.896
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-02 15:03:33.896
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-06-02 15:03:34.325
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-02 15:03:34.325
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-06-02 15:03:40.448
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\spsoft'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2026-06-03 09:11:36.483 -----------------------------------------------
+eclipse.buildId=4.37.0.202509051843
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2026-06-03 09:11:40.704
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2026-06-03 09:11:40.973
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (331) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2026-06-03 09:11:51.553
+!MESSAGE Logback config file: D:\GVR\springbatch_partioning\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-06-03 09:11:52.021
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-03 09:11:52.021
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-06-03 09:11:52.454
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-03 09:11:52.454
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-06-03 09:11:58.643
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\spsoft'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2026-07-17 09:43:27.382 -----------------------------------------------
+eclipse.buildId=4.37.0.202509051843
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2026-07-17 09:43:32.243
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2026-07-17 09:43:32.533
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (331) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2026-07-17 10:00:20.814
+!MESSAGE Logback config file: D:\GVR\springbatch_partioning\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-07-17 10:00:21.402
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-07-17 10:00:21.402
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-07-17 10:00:21.887
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-07-17 10:00:21.887
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2026-07-17 10:00:27.048
+!MESSAGE The content type with id "org.eclipse.wst.jsdt.core.jsSource" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2026-07-17 10:00:27.049
+!MESSAGE The content type with id "org.eclipse.wst.jsdt.core.jsSource" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-07-17 10:00:29.134
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\spsoft'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY amazon-q-eclipse 1 0 2026-07-17 10:00:32.338
+!MESSAGE Validated and fetched latest manifest
+
+!ENTRY amazon-q-eclipse 1 0 2026-07-17 10:00:34.590
+!MESSAGE Downloaded clients.zip to D:\GVR\springbatch_partioning\.metadata\.plugins\amazon-q-eclipse\lsp\AmazonQAgentic\1.73.0
+
+!ENTRY amazon-q-eclipse 1 0 2026-07-17 10:00:35.549
+!MESSAGE Downloaded servers.zip to D:\GVR\springbatch_partioning\.metadata\.plugins\amazon-q-eclipse\lsp\AmazonQAgentic\1.73.0
+
+!ENTRY amazon-q-eclipse 1 0 2026-07-17 10:00:36.196
+!MESSAGE Installing Amazon Q language server v1.73.0 to D:\GVR\springbatch_partioning\.metadata\.plugins\amazon-q-eclipse\lsp\AmazonQAgentic\1.73.0 (Attribution notice for aws-lsp-codewhisperer.js can be found at: https://aws-language-servers.us-east-1.amazonaws.com/af2c5911-590c-4642-abc2-ae39f3eb0caf/THIRD_PARTY_LICENSES)
+
+!ENTRY amazon-q-eclipse 1 0 2026-07-17 10:00:36.732
+!MESSAGE Injecting IDE trusted certificates from C:\Users\spsoft\AppData\Local\Temp\eclipse-q-extra-ca3103312734123832513.pem into NODE_EXTRA_CA_CERTS
+
+!ENTRY amazon-q-eclipse 1 0 2026-07-17 10:00:37.587
+!MESSAGE Initializing communication with Amazon Q Lsp Server
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.456
+!MESSAGE [Info]	Runtime: Registering IAM credentials update handler
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.457
+!MESSAGE [Log]	[2026-07-17T04:30:38.417Z] lserver: Creating identity server.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.458
+!MESSAGE [Log]	[2026-07-17T04:30:38.416Z] lserver: Q Chat server has been initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.459
+!MESSAGE [Log]	[2026-07-17T04:30:38.416Z] lserver: Amazon Q Configuration server has been initialised
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.460
+!MESSAGE [Log]	[2026-07-17T04:30:38.416Z] lserver: SecurityScan server has been initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.461
+!MESSAGE [Log]	[2026-07-17T04:30:38.412Z] lserver: Amazon Q Inline Suggestion server has been initialised
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.462
+!MESSAGE [Info]	Runtime: Registering bearer credentials update handler
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.463
+!MESSAGE [Info]	Runtime: Initializing runtime with encryption
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.464
+!MESSAGE [Log]	[2026-07-17T04:30:38.456Z] lserver: Enabled Q Developer Profile support: true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.465
+!MESSAGE [Log]	[2026-07-17T04:30:38.456Z] lserver: Reading enableDeveloperProfileSupport setting from AWSInitializationOptions
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.465
+!MESSAGE [Log]	[2026-07-17T04:30:38.456Z] lserver: Region not provided by caller or runtime, falling back to default region (us-east-1) and endpoint
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-07-17 10:00:38.466
+!MESSAGE [Warning]	[2026-07-17T04:30:38.456Z] lserver: Server context is currently not supported in AmazonQ For Eclipse
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.467
+!MESSAGE [Info]	[2026-07-17T04:30:38.455Z] lserver: Logging level changed to log
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.467
+!MESSAGE [Info]	No workspace folders found in initialization parameters
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.468
+!MESSAGE [Log]	[2026-07-17T04:30:38.451Z] lserver: Amazon Q Service server has been initialised
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.469
+!MESSAGE [Log]	[2026-07-17T04:30:38.450Z] lserver: Amazon Q Service server has been initialised
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.470
+!MESSAGE [Log]	[2026-07-17T04:30:38.450Z] lserver: Workspace context server has been initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.470
+!MESSAGE [Info]	[2026-07-17T04:30:38.449Z] lserver: QCodeAnalysisServer
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.471
+!MESSAGE [Info]	Runtime: Initializing server "AWS CodeWhisperer" version "1.73.0" with capabilities:
+{"executeCommandProvider":{"commands":["aws/atxTransform/listOrCreateWorkspace","aws/atxTransform/listJobs","aws/atxTransform/startTransform","aws/atxTransform/getTransformInfo","aws/atxTransform/uploadPlan","aws/atxTransform/stopJob","aws/atxTransform/setCheckpoints","aws/atxTransform/updateWorkspace","aws/atxTransform/uploadPackages","aws/atxTransform/sendMessage","aws/atxTransform/listMessages","aws/atxTransform/batchGetMessages","aws/atxTransform/listArtifacts","aws/atxTransform/downloadArtifact","aws/atxTransform/completeLocalBuildHitl","aws/atxTransform/getJobDashboard","aws/atxTransform/getJobReport","aws/atxTransform/uploadCustomPlan","aws/atxTransform/loadOlderWorklogs","aws/chat/manageSubscription","aws/qNetTransform/startTransform","aws/qNetTransform/getTransform","aws/qNetTransform/pollTransform","aws/qNetTransform/pollTransformForPlan","aws/qNetTransform/getTransformPlan","aws/qNetTransform/cancelTransform","aws/qNetTransform/downloadArtifacts","aws/qNetTransform/cancelPolling","aws/codewhisperer/runSecurityScan","aws/codewhisperer/cancelSecurityScan"]},"textDocumentSync":{"openClose":true,"change":2,"save":{"includeText":true}},"workspace":{"workspaceFolders":{"supported":true,"changeNotifications":true},"fileOperations":{"didCreate":{"filters":[{"pattern":{"glob":"{**/*.abap,**/*.c,**/*.cpp,**/*.cs,**/*.dart,**/*.h,**/*.hcl,**/*.cc,**/*.hpp,**/*.go,**/*.java,**/*.js,**/*.json,**/*.jsonc,**/*.jsx,**/*.kt,**/*.kts,**/*.lua,**/*.wlua,**/*.php,**/*.ps1,**/*.psm1,**/*.py,**/*.r,**/*.rb,**/*.rs,**/*.sc,**/*.scala,**/*.sh,**/*.sql,**/*.sv,**/*.svh,**/*.swift,**/*.tf,**/*.ts,**/*.tsx,**/*.vh,**/*.vue,**/*.yaml,**/*.yml}","matches":"file"}}]},"didRename":{"filters":[{"pattern":{"glob":"{**/*.abap,**/*.c,**/*.cpp,**/*.cs,**/*.dart,**/*.h,**/*.hcl,**/*.cc,**/*.hpp,**/*.go,**/*.java,**/*.js,**/*.json,**/*.jsonc,**/*.jsx,**/*.kt,**/*.kts,**/*.lua,**/*.wlua,**/*.php,**/*.ps1,**/*.psm1,**/*.py,**/*.r,**/*.rb,**/*.rs,**/*.sc,**/*.scala,**/*.sh,**/*.sql,**/*.sv,**/*.svh,**/*.swift,**/*.tf,**/*.ts,**/*.tsx,**/*.vh,**/*.vue,**/*.yaml,**/*.yml}","matches":"file"}}]},"didDelete":{"filters":[{"pattern":{"glob":"{**/*.abap,**/*.c,**/*.cpp,**/*.cs,**/*.dart,**/*.h,**/*.hcl,**/*.cc,**/*.hpp,**/*.go,**/*.java,**/*.js,**/*.json,**/*.jsonc,**/*.jsx,**/*.kt,**/*.kts,**/*.lua,**/*.wlua,**/*.php,**/*.ps1,**/*.psm1,**/*.py,**/*.r,**/*.rb,**/*.rs,**/*.sc,**/*.scala,**/*.sh,**/*.sql,**/*.sv,**/*.svh,**/*.swift,**/*.tf,**/*.ts,**/*.tsx,**/*.vh,**/*.vue,**/*.yaml,**/*.yml}","matches":"file"}}]}}},"configurationProvider":{"sections":["aws.transformProfiles","aws.atx.transformProfiles","aws.q","aws.q.customizations","aws.q.developerProfiles"]},"chatOptions":{"quickActions":{"quickActionsCommandGroups":[{"commands":[{"command":"/help","description":"Learn more about Amazon Q","icon":"help"},{"command":"/clear","description":"Clear this session","icon":"trash"},{"command":"/compact","description":"Compact this conversation","icon":"folder"}]}]},"mcpServers":true,"modelSelection":true,"history":true,"export":true,"shortcut":false,"showLogs":false,"reroute":false,"codeReviewInChat":false}}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.472
+!MESSAGE [Log]	[2026-07-17T04:30:38.457Z] lserver: TransformConfigurationServer: Initialize called
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.473
+!MESSAGE [Log]	[2026-07-17T04:30:38.457Z] lserver: TransformConfigurationServer: Features keys: credentialsProvider, lsp, workspace, logging, runtime, sdkInitializator
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.474
+!MESSAGE [Log]	[2026-07-17T04:30:38.456Z] lserver: TransformConfigurationServer: Features runtime available: true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.475
+!MESSAGE [Log]	[2026-07-17T04:30:38.456Z] lserver: TransformConfigurationServer: Constructor called - server created
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.475
+!MESSAGE [Log]	[2026-07-17T04:30:38.456Z] lserver: Manager instance is initialize
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.486
+!MESSAGE [Info]	[2026-07-17T04:30:38.459Z] lserver: Initialized Runtimes OperationalTelemetry with optOut=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.672
+!MESSAGE [Log]	[2026-07-17T04:30:38.486Z] lserver: Client initialization params: {"processId":10688,"rootUri":null,"initializationOptions":{"aws":{"clientInfo":{"extension":{"name":"AmazonQ For Eclipse","version":"2.7.3.202605010210"},"clientId":"45470329-5592-4f49-96ff-c11495451e2f","name":"Spring Tools for Eclipse","version":"4.37.0.202509051843"},"awsClientCapabilities":{"q":{"developerProfiles":true,"pinnedContextEnabled":true,"customizationsWithMetadata":true,"modelSelection":true,"mcp":true},"window":{"showSaveFileDialog":true}}}},"capabilities":{"workspace":{"applyEdit":true,"workspaceEdit":{"documentChanges":true,"resourceOperations":["create","delete","rename"],"failureHandling":"undo","changeAnnotationSupport":{"groupsOnLabel":true}},"symbol":{"dynamicRegistration":true},"executeCommand":{"dynamicRegistration":true},"workspaceFolders":true,"configuration":true,"codeLens":{"refreshSupport":true}},"textDocument":{"synchronization":{"willSave":true,"willSaveWaitUntil":true,"didSave":true},"completion":{"completionItem":{"snippetSupport":true,"documentationFormat":["markdown","plaintext"],"resolveSupport":{"properties":["documentation","detail","additionalTextEdits"]},"insertTextModeSupport":{"valueSet":[1,2]}},"contextSupport":true,"completionList":{"itemDefaults":["commitCharacters","editRange","insertTextFormat","insertTextMode"]}},"hover":{"contentFormat":["markdown","plaintext"]},"signatureHelp":{},"references":{},"documentHighlight":{},"documentSymbol":{"symbolKind":{"valueSet":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]},"hierarchicalDocumentSymbolSupport":true},"formatting":{"dynamicRegistration":true},"rangeFormatting":{},"onTypeFormatting":{"dynamicRegistration":true},"definition":{"linkSupport":true},"typeDefinition":{"linkSupport":true},"codeAction":{"codeActionLiteralSupport":{"codeActionKind":{"valueSet":["quickfix","refactor","refactor.extract","refactor.inline","refactor.rewrite","source","source.organizeImports"]}},"dataSupport":true,"resolveSupport":{"properties":["edit"]},"dynamicRegistration":true},"codeLens":{},"documentLink":{},"colorProvider":{},"rename":{"prepareSupport":true},"publishDiagnostics":{},"foldingRange":{"lineFoldingOnly":true,"foldingRangeKind":{"valueSet":["comment","imports","region"]},"foldingRange":{"collapsedText":false}},"selectionRange":{},"inlayHint":{}},"window":{"workDoneProgress":true,"showMessage":{},"showDocument":{"support":true}}},"clientInfo":{"name":"AmazonQ For Eclipse","version":"2.7.3.202605010210"},"trace":"off","workspaceFolders":[]}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.673
+!MESSAGE [Info]	[2026-07-17T04:30:38.492Z] lserver: Initializing local project context
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.675
+!MESSAGE [Log]	[2026-07-17T04:30:38.492Z] lserver: Updating configuration of local context server
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-07-17 10:00:38.676
+!MESSAGE [Warning]	[2026-07-17T04:30:38.492Z] lserver: Agentic Review is currently not supported
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.677
+!MESSAGE [Log]	[2026-07-17T04:30:38.492Z] lserver: Chat configuration telemetry preference to OPTIN
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.678
+!MESSAGE [Log]	[2026-07-17T04:30:38.492Z] lserver: Chat configuration updated customizationArn to undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.679
+!MESSAGE [Info]	[2026-07-17T04:30:38.491Z] lserver: Watching 2 MCP config paths with chokidar
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.680
+!MESSAGE [Log]	[2026-07-17T04:30:38.488Z] lserver: Initializing database at C:\Users\spsoft\.aws\amazonq\history\chat-history-no-workspace.json
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.681
+!MESSAGE [Info]	[2026-07-17T04:30:38.487Z] lserver: In IAM Auth mode: false
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:38.682
+!MESSAGE [Log]	[2026-07-17T04:30:38.487Z] lserver: [SERVER] Initialized telemetry-dependent components: CodePercentageTracker, CodeDiffTracker, periodicLogging=false
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.218
+!MESSAGE [Log]	[2026-07-17T04:30:38.497Z] lserver: ATXTransformServer initialized (local-build-verification support enabled)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.226
+!MESSAGE [Log]	[2026-07-17T04:30:38.497Z] lserver: Attached new listener and notified of current config.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.228
+!MESSAGE [Info]	[2026-07-17T04:30:38.674Z] lserver: Current history total size: 6625 Bytes, max allowed: 209715200 Bytes
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.230
+!MESSAGE [Log]	[2026-07-17T04:30:38.669Z] lserver: Attached new listener and notified of current config.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.231
+!MESSAGE [Log]	[2026-07-17T04:30:38.497Z] lserver: Attached new listener and notified of current config.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.233
+!MESSAGE [Info]	[2026-07-17T04:30:38.669Z] lserver: Local context server has been initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.235
+!MESSAGE [Info]	[2026-07-17T04:30:38.669Z] lserver: skip building index because no workspace folder found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.240
+!MESSAGE [Info]	[2026-07-17T04:30:39.015Z] lserver: File watcher triggered - isProgrammaticChange: false, lastProgrammaticState: false
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.244
+!MESSAGE [Info]	[2026-07-17T04:30:39.014Z] lserver: MCP config file changed: C:\Users\spsoft\.aws\amazonq\agents\default.json
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.255
+!MESSAGE [Info]	[2026-07-17T04:30:38.684Z] lserver: Auth not ready (state: PENDING_CONNECTION), waiting before discovering MCP servers
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.259
+!MESSAGE [Info]	[2026-07-17T04:30:38.679Z] lserver: MCP: Manager initialized, waiting for auth before discovering servers
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.261
+!MESSAGE [Info]	[2026-07-17T04:30:38.679Z] lserver: MCP manager: initialized with 1 configs
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.264
+!MESSAGE [Info]	[2026-07-17T04:30:38.679Z] lserver: Migrated agent config to CLI format: C:\Users\spsoft\.aws\amazonq\agents\default.json
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.266
+!MESSAGE [Log]	[2026-07-17T04:30:39.248Z] lserver: Chat configuration telemetry preference to OPTIN
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.274
+!MESSAGE [Log]	[2026-07-17T04:30:39.248Z] lserver: Chat configuration updated customizationArn to undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.278
+!MESSAGE [Log]	[2026-07-17T04:30:39.248Z] lserver: Read configuration shareCodeWhispererContentWithAWS=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.286
+!MESSAGE [Log]	[2026-07-17T04:30:39.248Z] lserver: Read сonfiguration includeSuggestionsWithCodeReferences=false
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.288
+!MESSAGE [Log]	[2026-07-17T04:30:39.247Z] lserver: Read configuration shareCodeWhispererContentWithAWS=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.290
+!MESSAGE [Log]	[2026-07-17T04:30:39.247Z] lserver: Read сonfiguration includeSuggestionsWithCodeReferences=false
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.294
+!MESSAGE [Log]	[2026-07-17T04:30:39.241Z] lserver: Read configuration optOutTelemetryPreference=OPTIN
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.296
+!MESSAGE [Log]	[2026-07-17T04:30:39.241Z] lserver: Read configuration customizationArn=undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.298
+!MESSAGE [Log]	[2026-07-17T04:30:39.241Z] lserver: Read configuration optOutTelemetryPreference=OPTIN
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.302
+!MESSAGE [Log]	[2026-07-17T04:30:39.241Z] lserver: Read configuration customizationArn=undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.304
+!MESSAGE [Info]	[2026-07-17T04:30:39.248Z] lserver: Initializing local project context
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:39.305
+!MESSAGE [Log]	[2026-07-17T04:30:39.248Z] lserver: Updating configuration of local context server
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:41.026
+!MESSAGE [Info]	[2026-07-17T04:30:41.023Z] lserver: MCP: closing all clients and tracked processes
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:41.027
+!MESSAGE [Info]	[2026-07-17T04:30:41.023Z] lserver: Reinitializing MCP servers
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-07-17 10:00:41.032
+!MESSAGE [Warning]	[2026-07-17T04:30:41.030Z] lserver: MCP config not found at C:\Users\spsoft\.aws\amazonq\mcp.json, skipping.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:41.033
+!MESSAGE [Info]	[2026-07-17T04:30:41.030Z] lserver: MCP servers reinitialization completed. Total servers: 0
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:41.034
+!MESSAGE [Info]	[2026-07-17T04:30:41.030Z] lserver: Using agent configuration
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:41.036
+!MESSAGE [Info]	[2026-07-17T04:30:41.030Z] lserver: Successfully processed 1 agent config files and legacy MCP configs
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:41.038
+!MESSAGE [Info]	[2026-07-17T04:30:41.030Z] lserver: Loaded 0 servers from legacy MCP configs
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-07-17 10:00:48.758
+!MESSAGE [Warning]	[2026-07-17T04:30:48.757Z] lserver: Auth not ready after 10000ms, starting profile monitor without discovery
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:00:48.759
+!MESSAGE [Info]	[2026-07-17T04:30:48.757Z] lserver: ProfileStatusMonitor started - checking MCP configuration every 24 hours
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:01:06.202
+!MESSAGE [Log]	[2026-07-17T04:31:06.200Z] lserver: received 0 context command items
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:09.149
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:09.151
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:09.153
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:09.155
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:12.914
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:12.916
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:12.917
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:12.919
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:01:14.988
+!MESSAGE [Log]	[2026-07-17T04:31:14.986Z] lserver: received 0 context command items
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:01:16.622
+!MESSAGE [Log]	[2026-07-17T04:31:16.620Z] lserver: received 0 context command items
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:16.949
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:16.950
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:16.951
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-07-17 10:01:16.952
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:01:18.029
+!MESSAGE [Log]	[2026-07-17T04:31:18.028Z] lserver: received 0 context command items
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-07-17 10:01:18.186
+!MESSAGE [Log]	[2026-07-17T04:31:18.185Z] lserver: received 0 context command items
+
+!ENTRY amazon-q-eclipse 4 0 2026-07-17 10:02:37.200
+!MESSAGE Error processing workspace changes
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "java.net.URI.toString()" because "uri" is null
+	at software.aws.toolkits.eclipse.workspace.WorkspaceChangeListener$FileChangeTracker.processResourceDelta(WorkspaceChangeListener.java:99)
+	at software.aws.toolkits.eclipse.workspace.WorkspaceChangeListener$FileChangeTracker.lambda$0(WorkspaceChangeListener.java:89)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:78)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:92)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:92)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:61)
+	at software.aws.toolkits.eclipse.workspace.WorkspaceChangeListener$FileChangeTracker.trackChanges(WorkspaceChangeListener.java:84)
+	at software.aws.toolkits.eclipse.workspace.WorkspaceChangeListener.processResourceChange(WorkspaceChangeListener.java:59)
+	at software.aws.toolkits.eclipse.workspace.WorkspaceChangeListener.lambda$0(WorkspaceChangeListener.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
